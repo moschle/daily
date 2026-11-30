@@ -491,6 +491,16 @@ FESTE_WENDUNGEN = [
     (r"پیش[\s‌]*تر", "پیش‌تَر", "zuvor, früher"),
     (r"حکم[\s‌]+قطعی", "حُکمِ قَطعی", "rechtskräftiges Urteil"),
     (r"دو[\s‌]+تن(?![؀-ۿ])", "دو تَن", "zwei Personen"),
+    # 30.11.2026 (Fars, Persepolis-Meldung): zerlegt oder falsch glossiert
+    (r"کادر[\s‌]+فنی", "کادرِ فَنّی", "Trainerstab"),
+    (r"حاکی[\s‌]+از[\s‌]+(?:آن|این)[\s‌]+(?:است|بود)(?:[\s‌]+که)?", "حاکی از آن است که", "deutet darauf hin, dass"),
+    (r"حاکی[\s‌]+از", "حاکی از", "zeugt von"),
+    (r"اعلام[\s‌]+(?:می‌|نمی‌)?(?:شد|شود|شده|شوند|شدند)(?![؀-ۿ])", "اِعلام شُدَن", "bekanntgegeben werden"),
+    (r"ابتلا[\s‌]+به", "اِبتِلا به", "Erkrankung an"),
+    (r"به[\s‌]*دلیل", "بِه دَلیلِ", "wegen"),
+    (r"از[\s‌]+همان[\s‌]+ابتدا", "از هَمان اِبتِدا", "von Anfang an"),
+    (r"سرخ[\s‌]*پوشان", "سُرخ‌پوشان", "die Roten (Persepolis)"),
+    (r"آبی[\s‌]*پوشان", "آبی‌پوشان", "die Blauen (Esteghlal)"),
 ]
 
 
@@ -560,6 +570,8 @@ def _annotieren(text: str, woerter, complete):
         alle_w += w2
     # Namen aus Gemeinwörtern (14.11.: زرین کلاه als „golden, Hut“, خوشقدم, ماندگار علی) nicht glossieren
     namen = {x for x in alle_n if x and x in text}
+    # 30.11.: „علی (Name) علیپور (Name)“ – Teile eines längeren Namens nicht einzeln
+    namen = {x for x in namen if not any(x != y and x in y for y in namen)}
     teile_n = {norm(t) for x in namen for t in x.replace(ZWNJ, " ").split()}
     alle_w = [x for x in alle_w if not (x[0] and {norm(t) for t in x[0].split()} <= teile_n)]
     return alle_w, alle_v, namen
