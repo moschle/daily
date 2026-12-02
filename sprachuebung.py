@@ -501,6 +501,22 @@ FESTE_WENDUNGEN = [
     (r"از[\s‌]+همان[\s‌]+ابتدا", "از هَمان اِبتِدا", "von Anfang an"),
     (r"سرخ[\s‌]*پوشان", "سُرخ‌پوشان", "die Roten (Persepolis)"),
     (r"آبی[\s‌]*پوشان", "آبی‌پوشان", "die Blauen (Esteghlal)"),
+    # 02.12.2026 (Behrangi, Fars): Idiome und Konstruktionen ohne Erklärung oder mit Unsinnsglosse
+    (r"هنوز[\s‌]+که[\s‌]+هنوز[\s‌]+است", "هَنوز که هَنوز است", "bis heute immer noch"),
+    (r"همین[\s‌]+است[\s‌]+که[\s‌]+هست", "هَمین است که هَست", "es ist, wie es ist"),
+    (r"مگر[\s‌]+نه[\s‌]+این[\s‌]*ا?ست[\s‌]+که", "مَگَر نَ این است که", "ist es denn nicht so, dass"),
+    (r"ماه[\s‌]*هاست(?:[\s‌]+که)?", "ماه‌هاست که", "seit Monaten"),
+    (r"سال[\s‌]*هاست(?:[\s‌]+که)?", "سال‌هاست که", "seit Jahren"),
+    (r"همه[\s‌]*اش(?![؀-ۿ])", "هَمه‌اَش", "die ganze Zeit"),
+    (r"از[\s‌]+این[\s‌]+و[\s‌]+آن", "از این و آن", "von diesem und jenem"),
+    (r"و[\s‌]+دیگر[\s‌]+هیچ(?![؀-ۿ])", "و دیگَر هیچ", "und sonst nichts"),
+    (r"تا[\s‌]+این[\s‌]*که(?![؀-ۿ])", "تا اینکه", "bis schließlich"),
+    (r"طرف[\s‌]+مقابل", "طَرَفِ مُقابِل", "Gegenseite, Gegenpartei"),
+    (r"طرف[\s‌]*های[\s‌]+دعوا", "طَرَف‌هایِ دَعوا", "Streitparteien"),
+    (r"از[\s‌]+راه[\s‌]+(?:ب|ن|می‌)?رس[^\s.،؛!؟:]*", "از راه رَسیدَن", "eintreffen"),
+    (r"در[\s‌]+سر[\s‌]+(?:ن|می‌)?داشت[^\s.،؛!؟:]*", "دَر سَر داشتَن", "im Sinn haben"),
+    (r"پرده[\s‌]+از[\s‌]+(?:\S+[\s‌]+){1,3}بر(?:می‌)?داشت[^\s.،؛!؟:]*", "پَرده از چیزی بَرداشتَن", "etwas enthüllen"),
+    (r"بگذار[\s‌]+کنار|کنار[\s‌]+(?:می‌|ن)?(?:گذاشت|گذار)[^\s.،؛!؟:]*", "کِنار گذاشتَن", "beiseitelassen"),
 ]
 
 
@@ -601,7 +617,14 @@ def _annotieren_teil(text: str, woerter, complete):
          "erlassen, مدعی شدن = behaupten), Redewendungen (زیر گِل رفتن = begraben werden, بغض گلو را گرفتن = "
          "einen Kloß im Hals haben, موهای پاشنه‌نخواب = widerspenstiges, abstehendes Haar, چین خوردن = Falten bekommen). "
          "نمودن nach einem Nomen ist meist Hilfsverb wie کردن (تصور می‌نمود = stellte sich vor), nicht „erscheinen“; "
-         "مَن nach Zahlen ist eine Gewichtseinheit (Man, ca. 3 kg). \"form\" exakt wie im Text, \"fa\" Grundform mit Kurzvokalzeichen. Diese Wörter "
+         "مَن nach Zahlen ist eine Gewichtseinheit (Man, ca. 3 kg). "
+         "Auch Satzkonstruktionen und Partikeln, deren Sinn ein Lerner nicht aus den Wörtern erschließt, gehören hierher: "
+         "هنوز که هنوز است = bis heute immer noch, همین است که هست = es ist, wie es ist, مگر نه این است که = ist es "
+         "denn nicht so, dass, ماه‌هاست که = seit Monaten, آخر als Partikel (= aber doch, schließlich), از این و آن = von "
+         "diesem und jenem, و دیگر هیچ = und sonst nichts, طرف مقابل = Gegenpartei, از راه رسیدن = eintreffen, "
+         "در سر داشتن = im Sinn haben, (ع) nach Imamnamen = Friede sei mit ihm. Endungen (‑ها، ‑ام، ‑اش، ‑است) sind "
+         "nie eine eigene Vokabel. Wörter mit unbestimmtem ‑ی nicht mit einem anderen Lemma verwechseln "
+         "(مهمانی ساده = ein einfacher Gast, nicht „Fest“). \"form\" exakt wie im Text, \"fa\" Grundform mit Kurzvokalzeichen. Diese Wörter "
          "dann nicht einzeln unter 1.\n"
          "3. \"namen\": ALLE Eigennamen im Text (Personen, Orte, Flüsse, Dörfer, Beinamen), genau wie im Text, "
          "auch wenn sie aus normalen Wörtern bestehen (z. B. زرین کلاه، گل ببو، خوشقدم باجی، کشور سلطان، ماندگار علی) "
@@ -832,7 +855,8 @@ def erzeuge(lang_ex: dict, complete) -> dict:
 
     def tauglich(fa, de):
         return (fa and de and not NAME.search(de) and len(fa.split()) <= 4
-                and not re.search(r"[A-Za-z+?؟]", fa))
+                and not re.search(r"[A-Za-z+?؟]", fa)
+                and not re.search(r"suffix|endung|plural", de, re.I))   # 02.12.: „هاست – Suffix Plural“
 
     liste = [((v.get("fa") or "").strip(), (v.get("de") or "").strip(), (v.get("form") or "").strip())
              for v in d.get("neue_vokabeln", [])]
@@ -866,7 +890,19 @@ def erzeuge(lang_ex: dict, complete) -> dict:
     # Fällige und schwache Wörter (bei Vince: zuletzt "Nochmal") bekommen eine Klammer,
     # gehen aber nicht ins Anki-Paket.
     glossen = [(fa, de, form) for fa, de, form, _ in kandidaten]
-    glossen += [(n, "Name", n) for n in sorted(namen, key=len, reverse=True) if norm(n) not in gesehen]
+    # Namen nur beim ersten Auftreten überhaupt (02.12.: امام علی, ماهی سیاه کوچولو jeden Tag neu)
+    namen_datei = Path(lang_ex.get("buch_dir") or HERE) / "namen_bekannt.json"
+    try:
+        namen_alt = set(json.loads(namen_datei.read_text(encoding="utf-8")))
+    except Exception:
+        namen_alt = set()
+    namen_neu = {n for n in namen if norm(n) not in namen_alt}
+    glossen += [(n, "Name", n) for n in sorted(namen_neu, key=len, reverse=True) if norm(n) not in gesehen]
+    try:
+        namen_datei.write_text(json.dumps(sorted(namen_alt | {norm(n) for n in namen}), ensure_ascii=False),
+                               encoding="utf-8")
+    except Exception:
+        pass
     glossen += _faellige_pruefen(alles, [(v["word"], v["meaning"]) for v in due
                 if v.get("word") and v.get("meaning") and norm(v["word"]) not in gesehen], complete)
     gesetzt = set()

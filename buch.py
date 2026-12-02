@@ -26,6 +26,15 @@ def _laden(pfad: Path, leer):
         return leer
 
 
+def halbabstand(t: str) -> str:
+    """Wikisource-Texte (Behrangi, 02.12.2026) schreiben Leerzeichen statt Halbabstand:
+    „می خواهم“, „نتوانسته ام“, „ماه هاست“ – die Endungen wurden dann als „Suffix“ glossiert."""
+    t = re.sub(r"(?<![؀-ۿ‌])(ن?می) (?=[؀-ۿ])", "\\1‌", t)
+    t = re.sub(r"(?<=[؀-ۿ]) (ها|های|هایی|هاست|هایش|هایشان|تر|ترین)(?![؀-ۿ])", "‌\\1", t)
+    t = re.sub(r"(?<=ه) (ام|ای|ایم|اید|اند|اش|ات)(?![؀-ۿ])", "‌\\1", t)
+    return t
+
+
 def _w(t: str) -> int:
     return len(t.split())
 
@@ -35,7 +44,7 @@ def haeufigkeit(ordner: Path) -> Counter:
     c = Counter()
     for name in _laden(ordner / "reihenfolge.json", []):
         for a in _laden(ordner / "texte" / f"{name}.json", {}).get("absaetze", []):
-            c.update(WORT.findall(a))
+            c.update(WORT.findall(halbabstand(a)))
     return c
 
 
@@ -73,7 +82,7 @@ def abschnitt(ordner: Path) -> tuple[str, str] | None:
     text = _laden(ordner / "texte" / f"{name}.json", None)
     if not text:
         return None
-    abs_ = _teilen(text["absaetze"])
+    abs_ = _teilen([halbabstand(a) for a in text["absaetze"]])
     ende, n = len(abs_) - 1, 0
     for i in range(start, len(abs_)):
         n += _w(abs_[i])
