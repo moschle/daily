@@ -7642,7 +7642,7 @@
 {
 "word": "مِعمار",
 "meaning": "Architekt",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "قانون‌گُذاری",
@@ -7752,7 +7752,7 @@
 {
 "word": "بیاوَرَم",
 "meaning": "dass ich bringe (Konjunktiv von آوردن)",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "اُمیدوار بودَن",
@@ -8217,7 +8217,7 @@
 {
 "word": "تَفاوُتِ سِنّی",
 "meaning": "Altersunterschied",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "هَم‌سِن",
@@ -10217,7 +10217,7 @@
 {
 "word": "پیشرَفته",
 "meaning": "fortgeschritten, weit entwickelt",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "یادداشت",
@@ -11792,7 +11792,7 @@
 {
 "word": "سُرفه کَردَن",
 "meaning": "husten",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "زورَکی",
@@ -13152,7 +13152,7 @@
 {
 "word": "تَرتیب دادَن",
 "meaning": "arrangieren, organisieren",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "تهدید کردن",
@@ -13377,7 +13377,7 @@
 {
 "word": "لولا",
 "meaning": "Scharnier",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "لولاکش",
@@ -14647,7 +14647,7 @@
 {
 "word": "چَندمیلیون‌دُلاری",
 "meaning": "mehrere Millionen Dollar",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "کَسب‌وکار",
@@ -14987,7 +14987,7 @@
 {
 "word": "مَشوَرَت کَردَن",
 "meaning": "sich beraten",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "اِنتِقال",
@@ -15162,6 +15162,771 @@
 {
 "word": "کاربَری",
 "meaning": "Nutzerkonto",
+"gelernt": false
+},
+{
+"word": "دَر ضِمن",
+"meaning": "dabei, währenddessen",
+"gelernt": false
+},
+{
+"word": "نِگاه رَد‌وبَدَل کَردَن",
+"meaning": "Blicke tauschen",
+"gelernt": false
+},
+{
+"word": "تَکان دادَن",
+"meaning": "bewegen, schütteln",
+"gelernt": false
+},
+{
+"word": "غَمناک",
+"meaning": "traurig",
+"gelernt": false
+},
+{
+"word": "هَمان‌طوری‌که",
+"meaning": "genau so wie",
+"gelernt": false
+},
+{
+"word": "فال گِرِفتَن",
+"meaning": "wahrsagen, orakeln",
+"gelernt": false
+},
+{
+"word": "خوشحال",
+"meaning": "froh, glücklich",
+"gelernt": false
+},
+{
+"word": "نَزد",
+"meaning": "bei, zu",
+"gelernt": false
+},
+{
+"word": "بَرخِلاف",
+"meaning": "im Gegensatz zu",
+"gelernt": false
+},
+{
+"word": "حَبّه",
+"meaning": "Beere, Körnchen",
+"gelernt": false
+},
+{
+"word": "خُداوَند",
+"meaning": "Gott",
+"gelernt": false
+},
+{
+"word": "زَبَردَستی",
+"meaning": "Geschicklichkeit",
+"gelernt": false
+},
+{
+"word": "هَر‌طور",
+"meaning": "irgendwie, auf jede Weise",
+"gelernt": false
+},
+{
+"word": "پَسَندیده",
+"meaning": "gefällig, gutaussehend",
+"gelernt": false
+},
+{
+"word": "آواز خواندن",
+"meaning": "Singen",
+"gelernt": false
+},
+{
+"word": "بَرپا شُدَن",
+"meaning": "stattfinden, abgehalten werden",
+"gelernt": false
+},
+{
+"word": "حَج",
+"meaning": "Pilgerfahrt",
+"gelernt": false
+},
+{
+"word": "خاک‌سِپاری",
+"meaning": "Beerdigung",
+"gelernt": false
+},
+{
+"word": "صَدَقه",
+"meaning": "Almosen",
+"gelernt": false
+},
+{
+"word": "عِبادَت",
+"meaning": "Gottesdienst, Anbetung",
+"gelernt": false
+},
+{
+"word": "عِیادَت",
+"meaning": "Krankenbesuch",
+"gelernt": false
+},
+{
+"word": "فَرمودَن",
+"meaning": "befehlen, sagen",
+"gelernt": false
+},
+{
+"word": "مُستَحَبّی",
+"meaning": "empfohlen",
+"gelernt": false
+},
+{
+"word": "پیکَر",
+"meaning": "Leichnam, Körper",
+"gelernt": false
+},
+{
+"word": "کَدام‌یَک",
+"meaning": "welche von beiden",
+"gelernt": false
+},
+{
+"word": "به هَمراه داشتَن",
+"meaning": "mit sich bringen, aufwerfen",
+"gelernt": false
+},
+{
+"word": "ناله",
+"meaning": "Klage, Stöhnen",
+"gelernt": false
+},
+{
+"word": "شُنیده شُدَن",
+"meaning": "es verlautet, es heißt",
+"gelernt": false
+},
+{
+"word": "پُر شُدَن",
+"meaning": "voll werden, satt sein von",
+"gelernt": false
+},
+{
+"word": "جُرأَت",
+"meaning": "Mut",
+"gelernt": false
+},
+{
+"word": "اُمید دادَن",
+"meaning": "Hoffnung machen",
+"gelernt": false
+},
+{
+"word": "داخِل",
+"meaning": "Eintritt, innen",
+"gelernt": false
+},
+{
+"word": "دیگ",
+"meaning": "Kessel, Topf",
+"gelernt": false
+},
+{
+"word": "سَماوَر",
+"meaning": "Samowar",
+"gelernt": false
+},
+{
+"word": "اِلٰهی",
+"meaning": "mein Gott",
+"gelernt": false
+},
+{
+"word": "عَزا",
+"meaning": "Trauer",
+"gelernt": false
+},
+{
+"word": "مَطلَب",
+"meaning": "Angelegenheit",
+"gelernt": false
+},
+{
+"word": "بَرقَرار شُدَن",
+"meaning": "entstehen, zustande kommen",
+"gelernt": false
+},
+{
+"word": "آبدار",
+"meaning": "saftig, derb",
+"gelernt": false
+},
+{
+"word": "اِصرار",
+"meaning": "Beharren",
+"gelernt": false
+},
+{
+"word": "جَهاز",
+"meaning": "Mitgift",
+"gelernt": false
+},
+{
+"word": "جِگَر",
+"meaning": "Leber",
+"gelernt": false
+},
+{
+"word": "حَسرَت",
+"meaning": "Sehnsucht, Bedauern",
+"gelernt": false
+},
+{
+"word": "مُفَصَّل",
+"meaning": "ausführlich, groß",
+"gelernt": false
+},
+{
+"word": "مِهمانی",
+"meaning": "Fest, Einladung",
+"gelernt": false
+},
+{
+"word": "پافِشاری",
+"meaning": "Beharren",
+"gelernt": false
+},
+{
+"word": "چارقَد",
+"meaning": "Kopftuch",
+"gelernt": false
+},
+{
+"word": "وِرد زَبان بودَن",
+"meaning": "ständig im Munde führen",
+"gelernt": false
+},
+{
+"word": "بَرپا کَردَن",
+"meaning": "veranstalten, auf die Beine stellen",
+"gelernt": false
+},
+{
+"word": "تَرقِه شُدَن",
+"meaning": "explodieren, aufbrausen",
+"gelernt": false
+},
+{
+"word": "جَوان‌مَرگ",
+"meaning": "jung gestorben",
+"gelernt": false
+},
+{
+"word": "زَبَردَست",
+"meaning": "geschickt",
+"gelernt": false
+},
+{
+"word": "عَبّاسی",
+"meaning": "Abbasi",
+"gelernt": false
+},
+{
+"word": "لُر",
+"meaning": "Lure",
+"gelernt": false
+},
+{
+"word": "مُرده‌شورخانه",
+"meaning": "Leichenwaschhaus",
+"gelernt": false
+},
+{
+"word": "مَزد",
+"meaning": "Lohn",
+"gelernt": false
+},
+{
+"word": "مُژده",
+"meaning": "frohe Botschaft",
+"gelernt": false
+},
+{
+"word": "وَر",
+"meaning": "Dial.: weg, fort",
+"gelernt": false
+},
+{
+"word": "کَلاغی",
+"meaning": "schwarzes Kopftuch",
+"gelernt": false
+},
+{
+"word": "دُچارِ بَحث‌وجَدَل شُدَن",
+"meaning": "in Streit geraten",
+"gelernt": false
+},
+{
+"word": "به‌دَلیلِ اِبتِلا",
+"meaning": "aufgrund einer Erkrankung",
+"gelernt": false
+},
+{
+"word": "خارِج کَردَن",
+"meaning": "herausnehmen, streichen",
+"gelernt": false
+},
+{
+"word": "اِبهام",
+"meaning": "Unklarheit",
+"gelernt": false
+},
+{
+"word": "اُردو",
+"meaning": "Trainingslager",
+"gelernt": false
+},
+{
+"word": "عُضو",
+"meaning": "Mitglied",
+"gelernt": false
+},
+{
+"word": "باتَجرِبه",
+"meaning": "erfahren",
+"gelernt": false
+},
+{
+"word": "حاشِیه",
+"meaning": "Randvorfall",
+"gelernt": false
+},
+{
+"word": "حاکی",
+"meaning": "zeugend von",
+"gelernt": false
+},
+{
+"word": "سرخ‌پوش",
+"meaning": "Rotgekleideter",
+"gelernt": false
+},
+{
+"word": "فَنّی",
+"meaning": "technisch",
+"gelernt": false
+},
+{
+"word": "مُهاجِم",
+"meaning": "Stürmer",
+"gelernt": false
+},
+{
+"word": "ویروسی",
+"meaning": "viral, Virus-",
+"gelernt": false
+},
+{
+"word": "پیگیری",
+"meaning": "Nachforschung",
+"gelernt": false
+},
+{
+"word": "کادر",
+"meaning": "Stab, Team",
+"gelernt": false
+},
+{
+"word": "کِنار گُذاشته شُدَن",
+"meaning": "ausgeschlossen werden",
+"gelernt": false
+},
+{
+"word": "سُرخ‌پوشان",
+"meaning": "die Rotgekleideten",
+"gelernt": false
+},
+{
+"word": "تو فِکر بودَن",
+"meaning": "in Gedanken versunken sein",
+"gelernt": false
+},
+{
+"word": "وَقت گیر آوَردَن",
+"meaning": "einen günstigen Moment finden",
+"gelernt": false
+},
+{
+"word": "دَریا",
+"meaning": "Meer",
+"gelernt": false
+},
+{
+"word": "جَمع کَردَن",
+"meaning": "versammeln",
+"gelernt": false
+},
+{
+"word": "رَوان شُدَن",
+"meaning": "sich in Bewegung setzen, fließen",
+"gelernt": false
+},
+{
+"word": "جویبار",
+"meaning": "Bach",
+"gelernt": false
+},
+{
+"word": "عَقَب اُفتادَن",
+"meaning": "zurückbleiben",
+"gelernt": false
+},
+{
+"word": "اِحساس پیروزی کَردَن",
+"meaning": "ein Siegesgefühl empfinden",
+"gelernt": false
+},
+{
+"word": "آره",
+"meaning": "ja",
+"gelernt": false
+},
+{
+"word": "مَحکوم کَردَن",
+"meaning": "verurteilen",
+"gelernt": false
+},
+{
+"word": "هَمدیگَر",
+"meaning": "einander",
+"gelernt": false
+},
+{
+"word": "حَسرَت به دِل ماندَن",
+"meaning": "sich sehnen ohne Erfüllung",
+"gelernt": false
+},
+{
+"word": "بی‌میلی",
+"meaning": "Unlust",
+"gelernt": false
+},
+{
+"word": "خَزه",
+"meaning": "Moos",
+"gelernt": false
+},
+{
+"word": "خواب‌آلود",
+"meaning": "schläfrig",
+"gelernt": false
+},
+{
+"word": "قِصّه گُفتَن",
+"meaning": "eine Geschichte erzählen",
+"gelernt": false
+},
+{
+"word": "به‌زودی",
+"meaning": "bald",
+"gelernt": false
+},
+{
+"word": "آن‌طَرَف",
+"meaning": "jene Seite",
+"gelernt": false
+},
+{
+"word": "این‌طَرَف",
+"meaning": "diese Seite",
+"gelernt": false
+},
+{
+"word": "تَحسین",
+"meaning": "Bewunderung",
+"gelernt": false
+},
+{
+"word": "حَتماً",
+"meaning": "unbedingt",
+"gelernt": false
+},
+{
+"word": "دوازده‌هَزار",
+"meaning": "zwölftausend",
+"gelernt": false
+},
+{
+"word": "دوتایی",
+"meaning": "zu zweit",
+"gelernt": false
+},
+{
+"word": "سَقف",
+"meaning": "Dach",
+"gelernt": false
+},
+{
+"word": "نَوه",
+"meaning": "Enkel",
+"gelernt": false
+},
+{
+"word": "چِلّه",
+"meaning": "Wintersonnenwende",
+"gelernt": false
+},
+{
+"word": "کَسالَت",
+"meaning": "Unwohlsein, Trägheit",
+"gelernt": false
+},
+{
+"word": "یِک‌تِکّه",
+"meaning": "ein Stück, ein Fleck",
+"gelernt": false
+},
+{
+"word": "اِرتِکابِ تِروریسمِ اِقتِصادی",
+"meaning": "Begehung von Wirtschaftsterrorismus",
+"gelernt": false
+},
+{
+"word": "اِنحِطاطِ اَخلاقی",
+"meaning": "moralischer Verfall",
+"gelernt": false
+},
+{
+"word": "تَحتِ مُحاصِره",
+"meaning": "unter Blockade",
+"gelernt": false
+},
+{
+"word": "آزُردَن",
+"meaning": "verletzen",
+"gelernt": false
+},
+{
+"word": "اِرتِکاب",
+"meaning": "Begehung",
+"gelernt": false
+},
+{
+"word": "اِظهار",
+"meaning": "Aussage",
+"gelernt": false
+},
+{
+"word": "اِعتِراف",
+"meaning": "Eingeständnis",
+"gelernt": false
+},
+{
+"word": "تِروریسم",
+"meaning": "Terrorismus",
+"gelernt": false
+},
+{
+"word": "عَصَبی",
+"meaning": "nervös",
+"gelernt": false
+},
+{
+"word": "غافِل",
+"meaning": "unachtsam",
+"gelernt": false
+},
+{
+"word": "مَخفیگاه",
+"meaning": "Versteck, Bunker",
+"gelernt": false
+},
+{
+"word": "مُعادِل",
+"meaning": "gleichwertig, Äquivalent",
+"gelernt": false
+},
+{
+"word": "مُقاوَمَت",
+"meaning": "Widerstand",
+"gelernt": false
+},
+{
+"word": "پیروزی",
+"meaning": "Sieg",
+"gelernt": false
+},
+{
+"word": "سَر دَر آوَردَن",
+"meaning": "herausbekommen, verstehen",
+"gelernt": false
+},
+{
+"word": "میانِ حَرف دَویدَن",
+"meaning": "ins Wort fallen",
+"gelernt": false
+},
+{
+"word": "چَشم به هَم نَگذاشتَن",
+"meaning": "kein Auge zumachen",
+"gelernt": false
+},
+{
+"word": "وارِد شُدَن",
+"meaning": "eintreten",
+"gelernt": false
+},
+{
+"word": "روان",
+"meaning": "fließend",
+"gelernt": false
+},
+{
+"word": "نَفرین کَردَن",
+"meaning": "verfluchen",
+"gelernt": false
+},
+{
+"word": "شِکایَت کَردَن",
+"meaning": "sich beklagen",
+"gelernt": false
+},
+{
+"word": "هی",
+"meaning": "immer wieder",
+"gelernt": false
+},
+{
+"word": "دایِم",
+"meaning": "ständig",
+"gelernt": false
+},
+{
+"word": "بیخودی",
+"meaning": "vergeblich, umsonst",
+"gelernt": false
+},
+{
+"word": "حَقیقَت",
+"meaning": "Wahrheit",
+"gelernt": false
+},
+{
+"word": "مَطرَح شُدَن",
+"meaning": "zur Sprache kommen",
+"gelernt": false
+},
+{
+"word": "اِقامَت",
+"meaning": "Aufenthalt",
+"gelernt": false
+},
+{
+"word": "شِکایَت",
+"meaning": "Klage, Beschwerde",
+"gelernt": false
+},
+{
+"word": "عادی",
+"meaning": "gewöhnlich",
+"gelernt": false
+},
+{
+"word": "اَمیرُالمُؤمِنین",
+"meaning": "Befehlshaber der Gläubigen",
+"gelernt": false
+},
+{
+"word": "دَعوایِ حُقوقی",
+"meaning": "Rechtsstreit",
+"gelernt": false
+},
+{
+"word": "پا شُدَن",
+"meaning": "aufstehen",
+"gelernt": false
+},
+{
+"word": "هَمین است که هَست",
+"meaning": "es ist, wie es ist",
+"gelernt": false
+},
+{
+"word": "هَمه‌اَش",
+"meaning": "die ganze Zeit",
+"gelernt": false
+},
+{
+"word": "آخَر (Partikel)",
+"meaning": "aber doch, schließlich",
+"gelernt": false
+},
+{
+"word": "از این و آن",
+"meaning": "von diesem und jenem",
+"gelernt": false
+},
+{
+"word": "کِنار گذاشتَن",
+"meaning": "beiseitelassen",
+"gelernt": false
+},
+{
+"word": "تَلَف کَردَن",
+"meaning": "vergeuden",
+"gelernt": false
+},
+{
+"word": "و دیگَر هیچ",
+"meaning": "und sonst nichts",
+"gelernt": false
+},
+{
+"word": "راستی",
+"meaning": "eigentlich, wirklich",
+"gelernt": false
+},
+{
+"word": "دَر سَر داشتَن",
+"meaning": "im Sinn haben",
+"gelernt": false
+},
+{
+"word": "طَرَفِ مُقابِل",
+"meaning": "Gegenpartei",
+"gelernt": false
+},
+{
+"word": "از راه رَسیدَن",
+"meaning": "eintreffen",
+"gelernt": false
+},
+{
+"word": "تا اینکه",
+"meaning": "bis schließlich",
+"gelernt": false
+},
+{
+"word": "پَرده از چیزی بَرداشتَن",
+"meaning": "etwas enthüllen",
+"gelernt": false
+},
+{
+"word": "طَرَف‌هایِ دَعوا",
+"meaning": "Streitparteien",
+"gelernt": false
+},
+{
+"word": "ماه‌هاست که",
+"meaning": "seit Monaten",
+"gelernt": false
+},
+{
+"word": "مَگَر نَه این است که",
+"meaning": "ist es denn nicht so, dass",
+"gelernt": false
+},
+{
+"word": "بازگو کَردَن",
+"meaning": "erzählen, wiedergeben",
 "gelernt": false
 }
 ]
