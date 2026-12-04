@@ -11102,7 +11102,7 @@
 {
 "word": "بانَمَک",
 "meaning": "witzig, niedlich",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "نَمَک",
@@ -11262,7 +11262,7 @@
 {
 "word": "خِدمَت کَردَن بِه",
 "meaning": "jmdm. einen Dienst erweisen",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "بَدتَر",
@@ -11617,7 +11617,7 @@
 {
 "word": "نازَنین",
 "meaning": "lieb, zart, kostbar",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "لُطف کَردَن",
@@ -13117,7 +13117,7 @@
 {
 "word": "اِستِقرار",
 "meaning": "Stationierung",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "اساس",
@@ -14187,7 +14187,7 @@
 {
 "word": "اِشاره",
 "meaning": "Hinweis",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "باریک",
@@ -14197,7 +14197,7 @@
 {
 "word": "حَوض",
 "meaning": "Wasserbecken",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "مَعمولی",
@@ -14532,7 +14532,7 @@
 {
 "word": "پیراهَن",
 "meaning": "Hemd, Kleid",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "کَچَل",
@@ -14562,7 +14562,7 @@
 {
 "word": "بی‌دَلیلی",
 "meaning": "Grundlosigkeit",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "تَرسناک",
@@ -14877,7 +14877,7 @@
 {
 "word": "اَندیشیدَن",
 "meaning": "denken, nachsinnen",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "نَوجَوان",
@@ -14917,7 +14917,7 @@
 {
 "word": "لَبخَند زَدَن",
 "meaning": "lächeln",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "دَرد دِل کَردَن",
@@ -15872,7 +15872,7 @@
 {
 "word": "تَلَف کَردَن",
 "meaning": "vergeuden",
-"gelernt": false
+"gelernt": true
 },
 {
 "word": "و دیگَر هیچ",
@@ -15927,6 +15927,171 @@
 {
 "word": "بازگو کَردَن",
 "meaning": "erzählen, wiedergeben",
+"gelernt": false
+},
+{
+"word": "به سر زدن",
+"meaning": "verrückt sein, den Verstand verloren haben",
+"gelernt": false
+},
+{
+"word": "از آب دَر آمَدَن",
+"meaning": "sich herausstellen, so werden",
+"gelernt": false
+},
+{
+"word": "چَشم باز کَردَن",
+"meaning": "die Augen aufmachen, plötzlich merken",
+"gelernt": false
+},
+{
+"word": "خِیال گَردِش کَردَن",
+"meaning": "vorhaben spazieren zu gehen",
+"gelernt": false
+},
+{
+"word": "بَگو مَگو کَردَن",
+"meaning": "streiten, zanken",
+"gelernt": false
+},
+{
+"word": "خَبَر کَردَن",
+"meaning": "benachrichtigen, informieren",
+"gelernt": false
+},
+{
+"word": "نیم وَجَبی",
+"meaning": "Knirps, sehr kleines Kind",
+"gelernt": false
+},
+{
+"word": "عالِم",
+"meaning": "Gelehrter",
+"gelernt": false
+},
+{
+"word": "حَلَزون",
+"meaning": "Schnecke",
+"gelernt": false
+},
+{
+"word": "موجود",
+"meaning": "vorhanden",
+"gelernt": false
+},
+{
+"word": "اَنگار",
+"meaning": "als ob, scheinbar",
+"gelernt": false
+},
+{
+"word": "فَیلَسوف",
+"meaning": "Philosoph",
+"gelernt": false
+},
+{
+"word": "اَلَکی",
+"meaning": "grundlos, umsonst",
+"gelernt": false
+},
+{
+"word": "اینطوری",
+"meaning": "so, auf diese Weise",
+"gelernt": false
+},
+{
+"word": "بَدجِنسی",
+"meaning": "Bosheit",
+"gelernt": false
+},
+{
+"word": "وُرود",
+"meaning": "Einreise, Einfuhr",
+"gelernt": false
+},
+{
+"word": "اِلزام شُدَن",
+"meaning": "verpflichtet werden",
+"gelernt": false
+},
+{
+"word": "اِستِقرار داشتَن",
+"meaning": "stationiert sein, vorhanden sein",
+"gelernt": false
+},
+{
+"word": "اَساسی",
+"meaning": "grundlegend",
+"gelernt": false
+},
+{
+"word": "اِمکانات",
+"meaning": "Kapazitäten",
+"gelernt": false
+},
+{
+"word": "بالادَستی",
+"meaning": "übergeordnet",
+"gelernt": false
+},
+{
+"word": "بَنادِر",
+"meaning": "Häfen",
+"gelernt": false
+},
+{
+"word": "تَجهیزات",
+"meaning": "Ausrüstungen",
+"gelernt": false
+},
+{
+"word": "تَمَرکُز",
+"meaning": "Konzentration",
+"gelernt": false
+},
+{
+"word": "خُروج",
+"meaning": "Ausgang, Ausfuhr",
+"gelernt": false
+},
+{
+"word": "دَریانَوَردی",
+"meaning": "Schifffahrt",
+"gelernt": false
+},
+{
+"word": "دَریایی",
+"meaning": "maritim",
+"gelernt": false
+},
+{
+"word": "عَمَلیاتی",
+"meaning": "operativ, betrieblich",
+"gelernt": false
+},
+{
+"word": "مُناقَصه",
+"meaning": "Ausschreibung",
+"gelernt": false
+},
+{
+"word": "اِنتِقال‌دَهَنده",
+"meaning": "transportierend, überführend",
+"gelernt": false
+},
+{
+"word": "نَصب",
+"meaning": "Installation",
+"gelernt": false
+},
+{
+"word": "کالا",
+"meaning": "Ware",
+"gelernt": false
+},
+{
+"word": "بااین‌حال",
+"meaning": "dennoch, trotzdem",
 "gelernt": false
 }
 ]
