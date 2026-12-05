@@ -112,6 +112,7 @@ Ziel: Futro wie ein „Pamir Lapis One“ — läuft rund um die Uhr, Home Assis
 - [ ] Pala Note (Waveshare ESP32-S3-ePaper-1.54) prüfen: Board-Version 8 MB Flash/8 MB PSRAM? Gehäuse drucken lassen, größerer Akku; Aufnahmen lokal über den Futro transkribieren statt OpenAI
 
 ## DFG-Sachbeihilfe (Entscheidung 26.10.2026: sofort angehen)
+- [ ] **Fr 11.12., 19 Uhr: Besprechung DFG-Antrag mit Purnaqcheband** (Stud.IP-Raum „Prophetie“; Link in foerderungen/05_dfg/DFG_Antrag/Korrekturen_Purnaqcheband_2026-12-04.md). Vorher: Termin per Mail bestätigen (Entwurf in derselben Datei) · Korrekturen aus dem annotierten Ausdruck einarbeiten (Liste A) · überarbeitete Fassung vorab schicken · offene Punkte (Liste B) mitnehmen
 - Antragsteller formal Purnaqcheband (Promotion nötig), Moritz schreibt den Antrag; beantragt wird die eigene Doktorandenstelle + Reise-/Sachmittel; Laufzeit i. d. R. 36 Monate; keine feste Frist
 - [ ] Purnaqcheband: Treffen 03.11. findet nicht statt → schleunigst Fahrplan (Annahme, DFG, Landesgraduiertenförderung, Gutachten, Stipendien) zusammenstellen und ihm vorstellen; Zusage als Antragsteller, Zeitplan, Rolle der Fakultät
 - [ ] Forschungsförderung MLU (Drittmittelberatung) um Beratungstermin bitten — Antragsformulare, Kalkulation Personalmittel, interne Abläufe
