@@ -941,7 +941,7 @@
 },
 {
 "word": "اِطِلاعات",
-"meaning": "Informationen",
+"meaning": "Informationen; Nachrichtendienst",
 "gelernt": true
 },
 {
@@ -1156,7 +1156,7 @@
 },
 {
 "word": "مُعَرِّفی کَردَن",
-"meaning": "vorstellen",
+"meaning": "vorstellen; empfehlen (eine Person)",
 "gelernt": true
 },
 {
@@ -3241,7 +3241,7 @@
 },
 {
 "word": "حِساب کردَن",
-"meaning": "rechnen, ausrechnen",
+"meaning": "rechnen, ausrechnen; bezahlen (Rechnung)",
 "gelernt": true
 },
 {
@@ -6961,7 +6961,7 @@
 },
 {
 "word": "اَز جایی رَد شُدَن",
-"meaning": "an einem Ort vorbeikommen, etw. passieren",
+"meaning": "an einem Ort vorbeikommen, etw. passieren; durch einen Ort fließen",
 "gelernt": true
 },
 {
@@ -16247,6 +16247,441 @@
 {
 "word": "رَسولُ‌الله",
 "meaning": "Gesandter Gottes",
+"gelernt": false
+},
+{
+"word": "دیدار",
+"meaning": "Treffen, Begegnung, Besuch",
+"gelernt": false
+},
+{
+"word": "دیدار کَردَن با …",
+"meaning": "sich treffen mit …, besuchen",
+"gelernt": false
+},
+{
+"word": "چَندتا اَز …",
+"meaning": "einige von …, ein paar von …",
+"gelernt": false
+},
+{
+"word": "با چَندتا اَز دوستام دیدار کَردَم",
+"meaning": "Ich habe mich mit ein paar Freunden getroffen.",
+"gelernt": false
+},
+{
+"word": "اَز + روزِ هَفته",
+"meaning": "seit + Wochentag",
+"gelernt": false
+},
+{
+"word": "خونه موندَن",
+"meaning": "zu Hause bleiben (ugs.)",
+"gelernt": false
+},
+{
+"word": "موندَن",
+"meaning": "bleiben (ugs.)",
+"gelernt": false
+},
+{
+"word": "دالِ عَدَس",
+"meaning": "geschälte Linsen, Dal",
+"gelernt": false
+},
+{
+"word": "عَدَس",
+"meaning": "Linse (Hülsenfrucht)",
+"gelernt": false
+},
+{
+"word": "مُصاحِبه‌یِ کاری",
+"meaning": "Vorstellungsgespräch",
+"gelernt": false
+},
+{
+"word": "مُحاسِبه",
+"meaning": "Berechnung",
+"gelernt": false
+},
+{
+"word": "مُحاسِبه کَردَن",
+"meaning": "berechnen",
+"gelernt": false
+},
+{
+"word": "مُشارِکَت",
+"meaning": "Beteiligung, Mitwirkung",
+"gelernt": false
+},
+{
+"word": "مُشارِکَت کَردَن دَر …",
+"meaning": "sich beteiligen an …",
+"gelernt": false
+},
+{
+"word": "بَرگُزاری",
+"meaning": "Ausrichtung, Durchführung",
+"gelernt": false
+},
+{
+"word": "نِشَستِ خَبَری",
+"meaning": "Pressekonferenz",
+"gelernt": false
+},
+{
+"word": "قاطی کَردَن",
+"meaning": "durcheinanderbringen, verwechseln; ausrasten (ugs.)",
+"gelernt": false
+},
+{
+"word": "تَعریف کَردَن اَز …",
+"meaning": "loben, jemanden rühmen",
+"gelernt": false
+},
+{
+"word": "آشنایی",
+"meaning": "Bekanntschaft",
+"gelernt": false
+},
+{
+"word": "آشنایی با کَسی",
+"meaning": "Bekanntschaft mit jemandem",
+"gelernt": false
+},
+{
+"word": "پیش اَز …",
+"meaning": "vor … (zeitlich, gehoben)",
+"gelernt": false
+},
+{
+"word": "تا بِه حال",
+"meaning": "bis jetzt, je, schon einmal",
+"gelernt": false
+},
+{
+"word": "صِفَتِ عالی + ‌ی + که …",
+"meaning": "der/die/das …ste, der/die …",
+"gelernt": false
+},
+{
+"word": "او زیباتَرین مَردی است که تا بِه حال دیده",
+"meaning": "Er ist der schönste Mann, den sie je gesehen hat.",
+"gelernt": false
+},
+{
+"word": "این رودخونه اَز شَهر رَد میشه",
+"meaning": "Dieser Fluss fließt durch die Stadt.",
+"gelernt": false
+},
+{
+"word": "خواهَد + مادّه‌یِ ماضی",
+"meaning": "Futur (er wird …)",
+"gelernt": false
+},
+{
+"word": "سَوار شُدَن",
+"meaning": "einsteigen; fahren mit",
+"gelernt": false
+},
+{
+"word": "سَوار کَردَن",
+"meaning": "mitnehmen, einsteigen lassen",
+"gelernt": false
+},
+{
+"word": "می + ماضی",
+"meaning": "Gewohnheit in der Vergangenheit (pflegte zu …)",
+"gelernt": false
+},
+{
+"word": "این قَطاری بود که هَمیشه سَوار می‌شُدَم",
+"meaning": "Das war der Zug, den ich immer genommen habe.",
+"gelernt": false
+},
+{
+"word": "مَحَلِّ کار",
+"meaning": "Arbeitsplatz, Arbeitsstelle",
+"gelernt": false
+},
+{
+"word": "فاصِله داشتَن اَز …",
+"meaning": "entfernt sein von …",
+"gelernt": false
+},
+{
+"word": "یِک ساعَت و نیم",
+"meaning": "anderthalb Stunden",
+"gelernt": false
+},
+{
+"word": "تَنها + اِسم",
+"meaning": "der/die/das einzige …",
+"gelernt": false
+},
+{
+"word": "این تَنها دِرَختِ باقی‌مانده دَر جَنگَل بود",
+"meaning": "Das war der einzige verbliebene Baum im Wald.",
+"gelernt": false
+},
+{
+"word": "دَر فاصِله‌یِ … کیلومِتری",
+"meaning": "im Umkreis von … Kilometern",
+"gelernt": false
+},
+{
+"word": "آخَرین باری که …",
+"meaning": "das letzte Mal, als …",
+"gelernt": false
+},
+{
+"word": "اون مَوقَع",
+"meaning": "damals (ugs.)",
+"gelernt": false
+},
+{
+"word": "اون زَمان",
+"meaning": "damals",
+"gelernt": false
+},
+{
+"word": "اِطِّلاع دادَن",
+"meaning": "informieren, Bescheid geben",
+"gelernt": false
+},
+{
+"word": "… یا نه",
+"meaning": "ob … oder nicht",
+"gelernt": false
+},
+{
+"word": "فَردا می‌فَهمَم که وَقت دارَم یا نه",
+"meaning": "Morgen erfahre ich, ob ich Zeit habe oder nicht.",
+"gelernt": false
+},
+{
+"word": "پَریز",
+"meaning": "Steckdose",
+"gelernt": false
+},
+{
+"word": "صِفَتِ تَفضیلی + اَز …",
+"meaning": "…er als … (Vergleich)",
+"gelernt": false
+},
+{
+"word": "صِفَتِ تَفضیلی + تا …",
+"meaning": "…er als … (ugs.)",
+"gelernt": false
+},
+{
+"word": "شَب‌ها اَز روزها جالِب‌تَر بودَن",
+"meaning": "Die Nächte waren interessanter als die Tage.",
+"gelernt": false
+},
+{
+"word": "مَنَم هَمین‌طور",
+"meaning": "ich auch",
+"gelernt": false
+},
+{
+"word": "هیچ‌کَس + فِعلِ مَنفی",
+"meaning": "niemand …",
+"gelernt": false
+},
+{
+"word": "هیچ‌کَس به ژاپُن نَرَفته",
+"meaning": "Niemand ist nach Japan gefahren.",
+"gelernt": false
+},
+{
+"word": "مَعمول",
+"meaning": "üblich, gebräuchlich",
+"gelernt": false
+},
+{
+"word": "خِیلی مَعمول است که …",
+"meaning": "es ist sehr üblich, dass …",
+"gelernt": false
+},
+{
+"word": "تُوصیه",
+"meaning": "Empfehlung, Rat",
+"gelernt": false
+},
+{
+"word": "تُوصیه کَردَن",
+"meaning": "empfehlen, raten",
+"gelernt": false
+},
+{
+"word": "پیشنَهاد کَردَن",
+"meaning": "vorschlagen",
+"gelernt": false
+},
+{
+"word": "تَجویز کَردَن",
+"meaning": "verschreiben (Arzt)",
+"gelernt": false
+},
+{
+"word": "خُداحافِظی کَردَن",
+"meaning": "sich verabschieden",
+"gelernt": false
+},
+{
+"word": "بَعضی اُوقات",
+"meaning": "manchmal",
+"gelernt": false
+},
+{
+"word": "گاه‌بِه‌گاه",
+"meaning": "ab und zu",
+"gelernt": false
+},
+{
+"word": "هَر اَز گاهی",
+"meaning": "hin und wieder",
+"gelernt": false
+},
+{
+"word": "مَعلومه",
+"meaning": "klar, natürlich (ugs.)",
+"gelernt": false
+},
+{
+"word": "مَعلوم است",
+"meaning": "es ist klar",
+"gelernt": false
+},
+{
+"word": "پَرونده‌یِ جِنایی",
+"meaning": "Kriminalfall",
+"gelernt": false
+},
+{
+"word": "جِنایی",
+"meaning": "Kriminal-, kriminell",
+"gelernt": false
+},
+{
+"word": "مُجرِمانه",
+"meaning": "kriminell, strafbar",
+"gelernt": false
+},
+{
+"word": "کِیفَری",
+"meaning": "strafrechtlich, Straf-",
+"gelernt": false
+},
+{
+"word": "پُلیسِ آگاهی",
+"meaning": "Kriminalpolizei",
+"gelernt": false
+},
+{
+"word": "مُجرِم",
+"meaning": "Täter, Straftäter",
+"gelernt": false
+},
+{
+"word": "تَبَهکار",
+"meaning": "Verbrecher",
+"gelernt": false
+},
+{
+"word": "اَرزیابی",
+"meaning": "Bewertung, Beurteilung",
+"gelernt": false
+},
+{
+"word": "اَرزیابی کَردَن",
+"meaning": "bewerten, beurteilen",
+"gelernt": false
+},
+{
+"word": "تَحلیل",
+"meaning": "Analyse, Auswertung",
+"gelernt": false
+},
+{
+"word": "تَحلیل کَردَن",
+"meaning": "analysieren, auswerten",
+"gelernt": false
+},
+{
+"word": "بَرَّسی",
+"meaning": "Prüfung, Untersuchung",
+"gelernt": false
+},
+{
+"word": "بَرَّسی کَردَن",
+"meaning": "prüfen, untersuchen",
+"gelernt": false
+},
+{
+"word": "مَنبَع‌باز",
+"meaning": "Open Source, quelloffen",
+"gelernt": false
+},
+{
+"word": "اِطِّلاعاتِ مَنبَع‌باز",
+"meaning": "OSINT",
+"gelernt": false
+},
+{
+"word": "روی چیزی کار کَردَن",
+"meaning": "an etwas arbeiten",
+"gelernt": false
+},
+{
+"word": "روش کار کَردَن",
+"meaning": "daran arbeiten (ugs.)",
+"gelernt": false
+},
+{
+"word": "این پروژه‌ای که روش کار کَردَم",
+"meaning": "das Projekt, an dem ich gearbeitet habe",
+"gelernt": false
+},
+{
+"word": "قاتِلِ سِریالی",
+"meaning": "Serienmörder",
+"gelernt": false
+},
+{
+"word": "اون قاتِلِ سِریالی هَر هَفته آدَم می‌کُشت",
+"meaning": "Der Serienmörder tötete jede Woche einen Menschen.",
+"gelernt": false
+},
+{
+"word": "اون قاتِلِ سِریالی پَنج نَفَر را کُشت",
+"meaning": "Der Serienmörder tötete fünf Menschen.",
+"gelernt": false
+},
+{
+"word": "هَمکارِ کَسی بودَن",
+"meaning": "jemandes Kollege sein",
+"gelernt": false
+},
+{
+"word": "اِنتِقام",
+"meaning": "Rache",
+"gelernt": false
+},
+{
+"word": "اِنتِقام گِرِفتَن اَز …",
+"meaning": "sich rächen an …",
+"gelernt": false
+},
+{
+"word": "سِریالِ کُمِدی",
+"meaning": "Comedyserie",
+"gelernt": false
+},
+{
+"word": "دَر حالِ پَخش",
+"meaning": "läuft gerade (Sendung)",
 "gelernt": false
 }
 ]
