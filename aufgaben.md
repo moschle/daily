@@ -5,27 +5,28 @@
 > Regel für den Morgenbrief: Einträge mit [x] sind erledigt. Bei Widersprüchen gilt der neueste STAND-Block.
 
 ## STAND 11.12.2026 — nach dem Gespräch mit Purnaqchéband
+> Abends bearbeitet: 8 Mail-Entwürfe in ~/Projects/foerderungen/00_uebersicht/mails_2026-12-11.md (nichts verschickt; Reihenfolge: Purnaqchéband zuerst, Brookshaw erst nach Zusage zum Empfehlungsschreiben). DFG-Entwurf überarbeitet (~/Documents/Promotion/DFG_Antrag/DFG_Projektbeschreibung_Entwurf.md, Sicherung …_vor_2026-12-11.md). Reise/Stipendien/Schwellen: foerderungen/00_uebersicht/arbeitspapier_2026-12-11_reise_stipendien_schwellen.md
 ### Termine und Kontakte
-- [ ] Drittmittelbewirtschaftung MLU: Termin mit Fr. Meyer anfragen, Ziel Januar 2027 (https://forschung.verwaltung.uni-halle.de/kontakt/drittmittelbewirtschaftung/) — Kalkulation DFG (Stelle, Oxford, Reisen, Reviewer)
-- [ ] Purnaqchéband: regelmäßig erinnern und nachfassen, auch nach Treffen oder Antworten (Daueraufgabe, etwa alle zwei Wochen)
-- [ ] Dankesmail an Rzehak
-- [ ] Absage an Frau Stephan (Entscheidung 11.12.; ersetzt den Vermerk „NICHT absagen“ vom 09.10.)
+- [ ] Drittmittelbewirtschaftung MLU: Termin mit Silvia Meyer (DFG-Einzelförderung, silvia.meyer@verwaltung.uni-halle.de, 0345 55-21264) anfragen, Ziel Januar 2027 — Mail-Entwurf Nr. 2 (https://forschung.verwaltung.uni-halle.de/kontakt/drittmittelbewirtschaftung/) — Kalkulation DFG (Stelle, Oxford, Reisen, Reviewer)
+- [x] Purnaqchéband: regelmäßig erinnern — Serientermin im Kalender „Moritz“ alle 2 Wochen, montags 10:00, ab 04.01.2027
+- [ ] Mail an Purnaqchéband (Dank, Ergebnisse, Bitte um Empfehlungsschreiben Oxford, Frage Dienststellung) — Entwurf Nr. 1
+- [ ] Dankesmail an Rzehak — Entwurf Nr. 3 (Adresse eintragen)
+- [ ] Absage an Frau Stephan (Entscheidung 11.12.; ersetzt den Vermerk „NICHT absagen“ vom 09.10.) — Entwurf Nr. 4
 ### DFG-Antrag weiterschreiben
-- [ ] KI-Floskeln/„AI-Slop“ aus dem Text entfernen
-- [ ] Durchgehend so schreiben, dass auch Fachfremde alles verstehen: jeden Begriff und jeden Schritt erklären, besser kontextualisieren
-- [ ] Kosten ergänzen: Oxford, Reisen, landessprachliche Reviewer für die Kontrollgruppe u. a.
+- [x] KI-Floskeln entfernt, Begriffe erklärt, neuer Absatz „Zum Verständnis“ (11.12.) — [ ] selbst gegenlesen
+- [x] Kosten kalkuliert: Stelle 65 % × 36 Mon. = 163.215 € (DFG-Satz 2027), Sachmittel 28.750 € (Feldphasen, Oxford, Tagungen, Kontrollgruppe, wazan-Review, Beschaffung); Oxford als AP 4a, Feldphase 2 auf Monate 19–21 — [ ] mit Fr. Meyer abstimmen
 ### Korpus und Quellen
-- [ ] Dilorom nach früher Literatur und ausdrücklich nach den Frühwerken der Autorinnen fragen
-- [ ] Ahrory (Ahrary) ausfindig machen und anfragen
-- [ ] Tadschikischen Wissenschaftler aus dem ANOR-Board anfragen? (vermutlich Kamoludin Abdullaev — prüfen)
+- [ ] Dilorom nach früher Literatur und Frühwerken fragen — Entwurf Nr. 5 (Tadschikisch, gegenlesen)
+- [ ] Ahrary ausfindig machen und anfragen — Entwurf Nr. 6; keine Adresse hinterlegt → über Bibliothek Chudschand oder Dilorom
+- [ ] Kamoludin Abdullaev (ANOR-Board) um Rat + ggf. schriftliche Kooperationszusage für DFG 4.6 bitten — Entwurf Nr. 7 (Adresse über kamolkhon.com)
 ### Oxford
-- [ ] Oxford angehen: Ansprechpartner finden, anschreiben, nach Möglichkeiten fragen — auch jenseits des Recognised Student vernetzen und vorbeikommen. Purnaqchéband hat ein Empfehlungsschreiben angeboten → einholen
+- [ ] Oxford angehen: Brookshaw anschreiben (Entwurf Nr. 8, erst nach Zusage Empfehlungsschreiben), vorher 1 S. Projektzusammenfassung Englisch + 2 Übersetzungen; Rückfall-Finanzierung DAAD-Kurzstipendium
 ### Reise
-- [ ] Tadschikistan-Reise so planen, dass sie für das LKA (Sicherheitsüberprüfung) unschädlich ist
+- [ ] Reise LKA-unschädlich: Iran/Afghanistan 2027 streichen, Tadschikistan/Usbekistan nur dokumentiert (Einladung, Reiseplan), nur Duschanbe/Sughd; vorher Frau Kohls fragen (Arbeitspapier Abschnitt 1)
 ### Grundsätzliches
-- [ ] Prüfen, welche weiteren Stipendien mit vergleichsweise wenig Aufwand machbar sind
-- [ ] Schwellen/Entscheidungspunkte festlegen (z. B. nach Antwort auf Stellenbewerbungen: was dann wegfällt, was weiterläuft)
-- [ ] Grundsatzfrage klären: Arbeit vs. DFG-Stelle vs. halbe Stelle — wie passt was zusammen
+- [x] Stipendien geprüft (Arbeitspapier Abschnitt 2): neu Gerda Henkel (jederzeit, Passung per Kurzmail klären), DAAD kurz als Oxford-Rückfall
+- [ ] Schwellen S0–S5 entscheiden (Arbeitspapier Abschnitt 3) — **S0: Wolfenbüttel ja/nein bis So 13.12.**
+- [ ] Grundsatzfrage Arbeit vs. DFG vs. halbe Stelle — Optionen A/B/C im Arbeitspapier
 
 ## STAND 27.11.2026 — Anträge, Residenzen, Ausschreibungs-Monitor
 - [x] Jobcenter: Weiterbewilligungsantrag gestartet (Antragstag 27.11., wirkt ab 01.11.) — [ ] Vorgang auf jobcenter.digital mit Nachweisen abschließen
