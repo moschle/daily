@@ -1,8 +1,31 @@
 # Aufgaben
 
-*Letzte Aktualisierung: 24. November 2026*
+*Letzte Aktualisierung: 11. Dezember 2026*
 
 > Regel für den Morgenbrief: Einträge mit [x] sind erledigt. Bei Widersprüchen gilt der neueste STAND-Block.
+
+## STAND 11.12.2026 — nach dem Gespräch mit Purnaqchéband
+### Termine und Kontakte
+- [ ] Drittmittelbewirtschaftung MLU: Termin mit Fr. Meyer anfragen, Ziel Januar 2027 (https://forschung.verwaltung.uni-halle.de/kontakt/drittmittelbewirtschaftung/) — Kalkulation DFG (Stelle, Oxford, Reisen, Reviewer)
+- [ ] Purnaqchéband: regelmäßig erinnern und nachfassen, auch nach Treffen oder Antworten (Daueraufgabe, etwa alle zwei Wochen)
+- [ ] Dankesmail an Rzehak
+- [ ] Absage an Frau Stephan (Entscheidung 11.12.; ersetzt den Vermerk „NICHT absagen“ vom 09.10.)
+### DFG-Antrag weiterschreiben
+- [ ] KI-Floskeln/„AI-Slop“ aus dem Text entfernen
+- [ ] Durchgehend so schreiben, dass auch Fachfremde alles verstehen: jeden Begriff und jeden Schritt erklären, besser kontextualisieren
+- [ ] Kosten ergänzen: Oxford, Reisen, landessprachliche Reviewer für die Kontrollgruppe u. a.
+### Korpus und Quellen
+- [ ] Dilorom nach früher Literatur und ausdrücklich nach den Frühwerken der Autorinnen fragen
+- [ ] Ahrory (Ahrary) ausfindig machen und anfragen
+- [ ] Tadschikischen Wissenschaftler aus dem ANOR-Board anfragen? (vermutlich Kamoludin Abdullaev — prüfen)
+### Oxford
+- [ ] Oxford angehen: Ansprechpartner finden, anschreiben, nach Möglichkeiten fragen — auch jenseits des Recognised Student vernetzen und vorbeikommen. Purnaqchéband hat ein Empfehlungsschreiben angeboten → einholen
+### Reise
+- [ ] Tadschikistan-Reise so planen, dass sie für das LKA (Sicherheitsüberprüfung) unschädlich ist
+### Grundsätzliches
+- [ ] Prüfen, welche weiteren Stipendien mit vergleichsweise wenig Aufwand machbar sind
+- [ ] Schwellen/Entscheidungspunkte festlegen (z. B. nach Antwort auf Stellenbewerbungen: was dann wegfällt, was weiterläuft)
+- [ ] Grundsatzfrage klären: Arbeit vs. DFG-Stelle vs. halbe Stelle — wie passt was zusammen
 
 ## STAND 27.11.2026 — Anträge, Residenzen, Ausschreibungs-Monitor
 - [x] Jobcenter: Weiterbewilligungsantrag gestartet (Antragstag 27.11., wirkt ab 01.11.) — [ ] Vorgang auf jobcenter.digital mit Nachweisen abschließen
@@ -112,7 +135,7 @@ Ziel: Futro wie ein „Pamir Lapis One“ — läuft rund um die Uhr, Home Assis
 - [ ] Pala Note (Waveshare ESP32-S3-ePaper-1.54) prüfen: Board-Version 8 MB Flash/8 MB PSRAM? Gehäuse drucken lassen, größerer Akku; Aufnahmen lokal über den Futro transkribieren statt OpenAI
 
 ## DFG-Sachbeihilfe (Entscheidung 26.10.2026: sofort angehen)
-- [ ] **Fr 11.12., 19 Uhr: Besprechung DFG-Antrag mit Purnaqcheband** (Stud.IP-Raum „Prophetie“; Link in foerderungen/05_dfg/DFG_Antrag/Korrekturen_Purnaqcheband_2026-12-04.md). Vorher: Termin per Mail bestätigen (Entwurf in derselben Datei) · Korrekturen aus dem annotierten Ausdruck einarbeiten (Liste A) · überarbeitete Fassung vorab schicken · offene Punkte (Liste B) mitnehmen
+- [x] **Fr 11.12., 19 Uhr: Besprechung DFG-Antrag mit Purnaqchéband** (geführt; Ergebnisse im STAND 11.12.) (Termin im Kalender, Antwort als Mail-Entwurf, Korrekturen A eingearbeitet) (Stud.IP-Raum „Prophetie“; Link in foerderungen/05_dfg/DFG_Antrag/Korrekturen_Purnaqcheband_2026-12-04.md). Vorher: Termin per Mail bestätigen (Entwurf in derselben Datei) · Korrekturen aus dem annotierten Ausdruck einarbeiten (Liste A) · überarbeitete Fassung vorab schicken · offene Punkte (Liste B) mitnehmen
 - Antragsteller formal Purnaqcheband (Promotion nötig), Moritz schreibt den Antrag; beantragt wird die eigene Doktorandenstelle + Reise-/Sachmittel; Laufzeit i. d. R. 36 Monate; keine feste Frist
 - [ ] Purnaqcheband: Treffen 03.11. findet nicht statt → schleunigst Fahrplan (Annahme, DFG, Landesgraduiertenförderung, Gutachten, Stipendien) zusammenstellen und ihm vorstellen; Zusage als Antragsteller, Zeitplan, Rolle der Fakultät
 - [ ] Forschungsförderung MLU (Drittmittelberatung) um Beratungstermin bitten — Antragsformulare, Kalkulation Personalmittel, interne Abläufe
