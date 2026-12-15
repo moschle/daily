@@ -8,6 +8,18 @@
 - [ ] **Kulturamt Frankfurt am Main, Mitarbeiter:in Literatur und Wissenschaft (w/m/d) — FRIST 27.12.2026**, EG 12 TVöD, Voll- oder Teilzeit, Gleitzeit + Homeoffice möglich, Abend-/Wochenendtermine bei Veranstaltungen. Aufgaben: OPEN BOOKS, literaTurm, Lyriktage Frankfurt, Frankfurter Premieren, Literatur im Römer; Drittmittel, Budget, Presse/Social Media, Betreuung geförderter Institutionen. Profil passt sehr gut (Warte/Brodyer Nächte, mephisto, lyrix, Literaturbetrieb). Haken: Dienstort Frankfurt statt Berlin; Vereinbarkeit mit Promotion → Teilzeit erwägen. Bewerbung nur über das Online-Portal der Stadt Frankfurt (Button „Jetzt bewerben“). Fragen zur Stelle: Dr. Vandenrath, 069 212-36091; zum Verfahren: Fr. Beierer, 069 212-35613. Ordner: ~/Documents/Bewerbungen/03_laufend/2026_Kulturamt_Frankfurt. Kalender „Arbeit“: Frist 27.12. mit Erinnerung 7 und 3 Tage vorher
 - Bewertung 12.12.: „eigentlich eine tolle Stelle“
 
+## STAND 15.12.2026 — Landesstipendium abgabefertig machen (Frist Mo 11.01.2027)
+Ordner: ~/Documents/Promotion/Promotion_MLU_Antrag (CHECKLISTE_Abgabe_2027-01-11.md)
+- [x] Annahme als Doktorand liegt vor (Kopie im Ordner)
+- [x] Arbeitsplan (3 S.), Lebenslauf (15.12.), Antragsformular vorausgefüllt
+- [ ] **Gutachten-Anfragen abschicken — diese Woche**: Entwürfe an Purnaqchéband und Rzehak liegen in Apple Mail (Anhänge dran, Empfänger eintragen); Rückgabe erbeten bis 07.01.
+- [ ] Antrag: Geburtsdatum/-ort, Staatsangehörigkeit, Familienstand, Konto, Semesterzahlen, Prüfungsdaten eintragen; unterschreiben
+- [ ] Thema und Fachrichtung im Antrag mit dem Annahmebescheid abgleichen
+- [ ] Zeugnisse MA + BA beglaubigen lassen (oder Originale am 11.01. mitnehmen)
+- [ ] Einkommensnachweis § 7a GradFVO (Bonsai)
+- [ ] Dekanat fragen, ob die Gutachten als PDF genügen
+- Stand Entscheidung: Stipendien sind für Moritz eher keine echte Variante (11.12.); Landesstipendium läuft als Absicherung trotzdem; KAS/Studienstiftung/Böll/Gerda Henkel offen bzw. zurückgestellt
+
 ## STAND 11.12.2026 — nach dem Gespräch mit Purnaqchéband
 > Abends bearbeitet: 8 Mail-Entwürfe in ~/Projects/foerderungen/00_uebersicht/mails_2026-12-11.md (nichts verschickt; Reihenfolge: Purnaqchéband zuerst, Brookshaw erst nach Zusage zum Empfehlungsschreiben). DFG-Entwurf überarbeitet (~/Documents/Promotion/DFG_Antrag/DFG_Projektbeschreibung_Entwurf.md, Sicherung …_vor_2026-12-11.md). Reise/Stipendien/Schwellen: foerderungen/00_uebersicht/arbeitspapier_2026-12-11_reise_stipendien_schwellen.md
 ### Termine und Kontakte
