@@ -20,6 +20,7 @@ from stellen_quellen_extra import (
     fetch_akademischejobs,
     fetch_arbeitsagentur,
     fetch_journojobs,
+    fetch_arbeitsagentur_osint,
     ist_leiche,
 )
 from stellen_scoring_extra import score_v3
@@ -123,6 +124,7 @@ def main() -> None:
         ("akademische-jobs", fetch_akademischejobs),
         ("arbeitsagentur", fetch_arbeitsagentur),
         ("journojobs", fetch_journojobs),
+        ("arbeitsagentur-osint", fetch_arbeitsagentur_osint),
         # bpb ist aus, bis das href-Muster sitzt: die Seite liefert
         # Artikel statt Ausschreibungen, und Titel wie "Zeichen von
         # Radikalisierung" holen sich über behörden_fachlich 4 Punkte.

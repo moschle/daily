@@ -4,6 +4,12 @@
 
 > Regel für den Morgenbrief: Einträge mit [x] sind erledigt. Bei Widersprüchen gilt der neueste STAND-Block.
 
+## STAND 16.12.2026 — Polizei Berlin 155-26: Nachrückerliste, OSINT fest im Stellen-Monitor
+- [x] Zwischenbescheid Polizei Berlin 155-26 (16.12.): nicht direkt ausgewählt, 6 Monate Nachrücker (bis ca. Mitte Juni 2027), vorbehaltlich Personalrat; abschließender Bescheid folgt
+- [x] Stellen-Monitor: neue Quelle arbeitsagentur-osint (bundesweit, OSINT/SOCMINT/Auswerter/Sprachauswerter, 45 Tage); KI-Profil um festen Suchauftrag OSINT/Sicherheitsbehörden ergänzt (mind. 7/10, auch Vollzeit)
+- [ ] Ersten Monitor-Lauf auf netcup prüfen (Log /automat/logs/stellen.log: Zeile „arbeitsagentur-osint: N Stellen“)
+- [ ] OSINT-Vorbereitung (Anki-Deck OSINT, Lehrplan) wieder aufnehmen, wenn neue Ausschreibung kommt
+
 ## STAND 12.12.2026 — neue Stelle Kulturamt Frankfurt
 - [ ] **Kulturamt Frankfurt am Main, Mitarbeiter:in Literatur und Wissenschaft (w/m/d) — FRIST 27.12.2026**, EG 12 TVöD, Voll- oder Teilzeit, Gleitzeit + Homeoffice möglich, Abend-/Wochenendtermine bei Veranstaltungen. Aufgaben: OPEN BOOKS, literaTurm, Lyriktage Frankfurt, Frankfurter Premieren, Literatur im Römer; Drittmittel, Budget, Presse/Social Media, Betreuung geförderter Institutionen. Profil passt sehr gut (Warte/Brodyer Nächte, mephisto, lyrix, Literaturbetrieb). Haken: Dienstort Frankfurt statt Berlin; Vereinbarkeit mit Promotion → Teilzeit erwägen. Bewerbung nur über das Online-Portal der Stadt Frankfurt (Button „Jetzt bewerben“). Fragen zur Stelle: Dr. Vandenrath, 069 212-36091; zum Verfahren: Fr. Beierer, 069 212-35613. Ordner: ~/Documents/Bewerbungen/03_laufend/2026_Kulturamt_Frankfurt. Kalender „Arbeit“: Frist 27.12. mit Erinnerung 7 und 3 Tage vorher
 - Bewertung 12.12.: „eigentlich eine tolle Stelle“

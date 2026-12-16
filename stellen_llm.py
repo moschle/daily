@@ -73,6 +73,7 @@ AKTUELLER FOKUS (seit 26.10.2026)
 Moritz konzentriert sich auf seine Promotion (Islamwissenschaft, MLU Halle; Start 2027) und deren Finanzierung. Gesucht werden NUR noch:
 1. Nebenjobs, die neben der Promotion gehen: Teilzeit bis etwa 20 h/Woche, Minijob/Midijob, Honorar/freie Mitarbeit, Hilfskraft-Stellen, flexibel oder remote, möglichst fachnah (Lektorat, Redaktion, Übersetzung, Recherche, Archiv/Erschließung, Kulturvermittlung, DaF-Honorar, Datenarbeit). Er hat aktuell einen Nachtdienst in der Pflege (ca. 1.500 € brutto/Monat) und gibt ihn für jeden besseren Nebenjob auf — besser heißt: fachnäher, besser bezahlt pro Stunde oder tagsüber/flexibel.
 2. Bezahlte Promotionsstellen und Stipendien, die zu seinem Thema passen (Islamwissenschaft, Iranistik, Zentralasien, persische/tadschikische Literatur, Übersetzung, Literaturwissenschaft mit Persisch-Bezug).
+3. FESTER SUCHAUFTRAG (seit 16.12.2026), unabhängig von Umfang und Vollzeit: OSINT-/SOCMINT-Analyse, Auswertung und Sprachauswertung (Arabisch, Persisch/Dari) bei Polizei, LKA, BKA, Bundespolizei, Verfassungsschutz, BND, BMI, Zoll. Er hat 2026 bei der Polizei Berlin (OSINT-Analyst, E12) Vortest und Auswahlgespräch bestanden und steht auf der Nachrückerliste. Solche Stellen mit mindestens 7/10 bewerten, außer die Frist ist abgelaufen oder ein Muss-Kriterium fehlt sicher; Ort ist hier zweitrangig.
 Vollzeitstellen und Stellen über ca. 25 h/Woche: höchstens 3, auch wenn sie inhaltlich passen. Postdoc-Stellen: 0–1.
 
 BEWERTUNG 0–10

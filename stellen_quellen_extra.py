@@ -625,3 +625,64 @@ def fetch_arbeitsagentur():
             time.sleep(0.5)
     print(f"arbeitsagentur: {len(jobs)} Stellen geladen", file=sys.stderr)
     return jobs
+
+
+# --- OSINT/Analyse bei Sicherheitsbehoerden (BA-Jobsuche, bundesweit) -------
+# Seit 16.12.2026 fester Suchauftrag: Polizei-, LKA- und Behoerdenstellen
+# erscheinen fast alle in der BA-Jobsuche, aber kaum in Fachportalen.
+BA_OSINT_SUCHEN = [
+    "OSINT",
+    "Open Source Intelligence",
+    "SOCMINT",
+    "OSINT Analyst",
+    "Internetrecherche Polizei",
+    "Analyst Landeskriminalamt",
+    "Auswerter Polizei",
+    "Sprachauswerter",
+]
+BA_OSINT_RE = re.compile(r"osint|socmint|open.?source|internetrecherche|online-recherche|"
+                         r"analyst|auswert|lagebild|ermittlungsunterst|islamis|extremis|"
+                         r"sprachkompetenz|arabisch|persisch|farsi|dari")
+
+
+def fetch_arbeitsagentur_osint():
+    import json
+    from datetime import date, timedelta
+    from urllib.parse import urlencode
+    grenze = (date.today() - timedelta(days=45)).isoformat()
+    jobs, ids = [], set()
+    for was in BA_OSINT_SUCHEN:
+        q = urlencode({"was": was, "angebotsart": 1, "size": 100, "page": 1})
+        req = urllib.request.Request(
+            "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs?" + q,
+            headers={"X-API-Key": "jobboerse-jobsuche", "User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                daten = json.load(r)
+        except Exception as e:
+            print(f"arbeitsagentur-osint {was}: {e}", file=sys.stderr)
+            continue
+        for s in daten.get("ergebnisliste", []):
+            ref = s.get("referenznummer")
+            if not ref or ref in ids:
+                continue
+            if (s.get("datumErsteVeroeffentlichung") or "") < grenze:
+                continue
+            titel = s.get("stellenangebotsTitel") or ""
+            if not BA_OSINT_RE.search((titel + " " + (s.get("hauptberuf") or "")).lower()):
+                continue
+            ids.add(ref)
+            orte = ", ".join(l.get("adresse", {}).get("ort", "")
+                              for l in s.get("stellenlokationen", [])[:2])
+            umfang = "Vollzeit" if s.get("arbeitszeitVollzeit") else "Teilzeit"
+            jobs.append({
+                "source": "arbeitsagentur-osint",
+                "id": "ba-" + ref,
+                "title": titel[:250],
+                "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/" + ref,
+                "summary": f"{s.get('hauptberuf','')} · {s.get('firma','')} · {orte} · {umfang} · OSINT/Sicherheitsbehörden (Suche: {was})",
+                "updated": s.get("datumErsteVeroeffentlichung", ""),
+            })
+        time.sleep(0.5)
+    print(f"arbeitsagentur-osint: {len(jobs)} Stellen geladen", file=sys.stderr)
+    return jobs
